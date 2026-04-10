@@ -94,6 +94,10 @@ export function useLocationData() {
     return MarketFitValues.LOW as MarketFit;
   }
 
+  function getDemographics(): CityDemographics[] {
+    return isLoaded ? cachedDemographics : [];
+  }
+
   // Auto-load data on first composable use
   ensureLoaded();
 
@@ -108,5 +112,6 @@ export function useLocationData() {
     getCompetitorsNearby,
     getNearestMySpa,
     getMarketFit,
+    getDemographics,
   };
 }

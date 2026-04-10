@@ -9,9 +9,14 @@ export const useLocationStore = defineStore('location', () => {
     selectedCity.value = city;
   }
 
+  function selectCityById(cityId: string, cities: CityDemographics[]) {
+    const city = cities.find((c) => c.id === cityId);
+    if (city) selectedCity.value = city;
+  }
+
   function clearSelection() {
     selectedCity.value = null;
   }
 
-  return { selectedCity, selectCity, clearSelection };
+  return { selectedCity, selectCity, selectCityById, clearSelection };
 });
