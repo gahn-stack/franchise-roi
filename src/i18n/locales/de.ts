@@ -1,0 +1,138 @@
+export default {
+  header: {
+    subtitle: 'Franchise ROI',
+    applyCta: 'Jetzt bewerben',
+    menu: 'Menü',
+    language: 'Sprache',
+  },
+  footer: {
+    rightsReserved: '© 2026 MySpa. Alle Rechte vorbehalten.',
+    attribution:
+      'Bevölkerungsdaten: Thomas Brinkhoff: City Population (CC BY 3.0) · Koordinaten: Wikidata (CC BY-SA 3.0) · Einkommen & Demografie: Statistisches Bundesamt (Datenlizenz Deutschland 2.0)',
+    privacy: 'Datenschutz',
+    imprint: 'Impressum',
+    disclaimer:
+      'Diese Anwendung bietet Schätzungen basierend auf Deinen Annahmen. Die tatsächlichen Ergebnisse können abweichen. Diese Berechnung stellt keine Finanzberatung dar.',
+  },
+  home: {
+    heroTitle: 'Ist Deine Stadt bereit für MySpa?',
+    heroSubtitle: 'Entdecke das Potenzial Deiner Stadt für einen MySpa Franchise Standort.',
+    applyCta: 'Jetzt bewerben',
+    loadingMap: 'Karte wird geladen...',
+  },
+  location: {
+    searchPlaceholder: 'Stadt oder PLZ eingeben...',
+    clearSearch: 'Suche zurücksetzen',
+    loadingMap: 'Karte wird geladen...',
+    population: 'Einwohner',
+    populationDensity: 'Einwohner/km²',
+    avgIncome: 'Ø Haushaltseinkommen',
+    bundesland: 'Bundesland',
+    competitorsNearby: 'Wettbewerber im Umkreis',
+    nearestMySpa: 'Nächste MySpa',
+    marketFit: 'Marktpotenzial',
+    marketFitHigh: 'HOCH',
+    marketFitMedium: 'MITTEL',
+    marketFitLow: 'GERING',
+    roiButton: 'ROI-Rechner starten',
+    withinRadius: 'im {radius} km Umkreis',
+    km: 'km',
+    noLocationSelected: 'Wähle eine Stadt aus der Suche, um Details zu sehen.',
+  },
+  calculator: {
+    title: 'ROI-Rechner',
+    noData: 'Keine Daten verfügbar. Passen Sie die Eingaben an.',
+    wizard: {
+      stepInvestment: 'Kosten',
+      stepRevenue: 'Einnahmen',
+      stepResults: 'Ergebnisse',
+      back: 'Zurück',
+      backToHome: 'Zur Startseite',
+      next: 'Weiter',
+    },
+    steps: {
+      investment: 'Kosten',
+      revenue: 'Einnahmen',
+      results: 'Ergebnisse',
+    },
+    investments: {
+      rentMonthly: 'Monatliche Miete',
+      rentMonthlyTooltip:
+        'Die monatlichen Mietkosten für Deine Geschäftsräume. In guter Lage in deutschen Großstädten typischerweise 2.000–6.000 €.',
+      renovation: 'Renovierung & Umbau',
+      renovationTooltip: 'Einmalige Kosten für den Umbau der Räumlichkeiten nach MySpa-Standards.',
+      equipment: 'Ausstattung & Möblierung',
+      equipmentTooltip:
+        'Sauna, Whirlpool, Beleuchtung, Soundsystem und Möbel für private Spa-Räume.',
+      marketingLaunch: 'Marketing-Eröffnungsbudget',
+      marketingLaunchTooltip:
+        'Kosten für die Eröffnungskampagne: Social Media, lokale Werbung, Events.',
+      staffCount: 'Mitarbeiteranzahl (initial)',
+      staffCountTooltip: 'Anzahl der Mitarbeiter für den Startbetrieb. Meist 2–4 Personen.',
+      staffCostMonthly: 'Ø Mitarbeiterkosten/Monat',
+      staffCostMonthlyTooltip: 'Durchschnittliche Kosten pro Mitarbeiter inkl. Sozialabgaben.',
+      insuranceMiscMonthly: 'Versicherung & Sonstiges/Monat',
+      insuranceMiscMonthlyTooltip:
+        'Betriebshaftpflicht, Inhaltsversicherung und sonstige monatliche Fixkosten.',
+      franchiseFee: 'Franchisegebühr (einmalig)',
+      franchiseFeeTooltip:
+        'Einmalige Gebühr für den Zugang zum MySpa-Franchisesystem, Markenrechte und Schulung.',
+    },
+    revenue: {
+      visitorsPerMonth: 'Erwartete Besucher/Monat',
+      visitorsPerMonthTooltip: 'Anzahl der erwarteten Kunden pro Monat bei voller Auslastung.',
+      averageTicket: 'Durchschnittlicher Ticketpreis',
+      averageTicketTooltip: 'Der durchschnittliche Umsatz pro Besuch (Buchung + Zusatzleistungen).',
+      occupancyRateYear1: 'Auslastung Jahr 1 (%)',
+      occupancyRateYear1Tooltip:
+        'Erwartete Raumauslastung im ersten Geschäftsjahr. Neue Standorte starten oft bei 30–50%.',
+      occupancyRateYear2: 'Auslastung Jahr 2 (%)',
+      occupancyRateYear2Tooltip: 'Typischerweise steigt die Auslastung im zweiten Jahr auf 50–70%.',
+      occupancyRateYear3: 'Auslastung Jahr 3 (%)',
+      occupancyRateYear3Tooltip: 'Nach der Etablierung erreichen etablierte Standorte 65–85%.',
+      monthlyGrowthRate: 'Monatliche Wachstumsrate (%)',
+      monthlyGrowthRateTooltip:
+        'Erwartetes monatliches Wachstum der Kundenzahlen durch Marketing und Mundpropaganda.',
+      fbUpliftPercent: 'Zusatzumsatz F&B & Produkte (%)',
+      fbUpliftPercentTooltip:
+        'Zusätzlicher Umsatz durch Getränke, Snacks und Wellness-Produkte als Aufschlag auf den Ticketpreis.',
+    },
+    metrics: {
+      totalInvestment: 'Gesamtinvestition',
+      monthlyFixedCosts: 'Monatliche Fixkosten',
+      monthlyRevenueYear1Avg: 'Ø Monatsumsatz Jahr 1',
+      monthlyProfitYear1Avg: 'Ø Monatsgewinn Jahr 1',
+      breakEvenMonth: 'Break-Even',
+      paybackPeriod: 'Amortisationszeitraum',
+      paybackPeriodMonths: 'Amortisationszeitraum',
+      threeYearNetProfit: '3-Jahres-Nettogewinn',
+      threeYearRoi: '3-Jahres-ROI',
+      threeYearROI: '3-Jahres-ROI',
+      annualROI: 'Jährlicher ROI',
+    },
+    charts: {
+      breakEvenTitle: 'Break-Even-Analyse',
+      revenueTitle: 'Umsatz vs. Kosten',
+      cumulativeProfit: 'Kumuliertes Ergebnis',
+      breakEven: 'Break-Even-Linie',
+      breakEvenMonth: 'Break-Even: Monat {month}',
+      revenue: 'Umsatz',
+      costs: 'Kosten',
+      months: 'Monate',
+      euros: 'Euro (€)',
+    },
+    disclaimer:
+      'Hinweis: Dies ist eine Schätzung basierend auf Deinen Annahmen. Die tatsächlichen Ergebnisse können abweichen. Diese Berechnung stellt keine Finanzberatung dar.',
+    cta: {
+      apply: 'Jetzt Franchisepartner werden',
+      share: 'Teilen',
+      copied: 'Kopiert!',
+    },
+  },
+  shared: {
+    back: 'Zurück',
+    next: 'Weiter',
+    showResults: 'Ergebnisse anzeigen',
+    loading: 'Laden...',
+  },
+};

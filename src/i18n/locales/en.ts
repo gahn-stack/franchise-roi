@@ -1,0 +1,138 @@
+export default {
+  header: {
+    subtitle: 'Franchise ROI',
+    applyCta: 'Apply Now',
+    menu: 'Menu',
+    language: 'Language',
+  },
+  footer: {
+    rightsReserved: '© 2026 MySpa. All rights reserved.',
+    attribution:
+      'Population data: Thomas Brinkhoff: City Population (CC BY 3.0) · Coordinates: Wikidata (CC BY-SA 3.0) · Income & Demographics: Statistisches Bundesamt (Data Licence Germany 2.0)',
+    privacy: 'Privacy',
+    imprint: 'Imprint',
+    disclaimer:
+      'This application provides estimates based on your assumptions. Actual results may vary. This calculation does not constitute financial advice.',
+  },
+  home: {
+    heroTitle: 'Is Your City Ready for MySpa?',
+    heroSubtitle: 'Discover the potential of your city for a MySpa franchise location.',
+    applyCta: 'Apply Now',
+    loadingMap: 'Loading map...',
+  },
+  location: {
+    searchPlaceholder: 'Enter city or postal code...',
+    clearSearch: 'Clear search',
+    loadingMap: 'Loading map...',
+    population: 'inhabitants',
+    populationDensity: 'inhabitants/km²',
+    avgIncome: 'Avg. household income',
+    bundesland: 'State',
+    competitorsNearby: 'Competitors nearby',
+    nearestMySpa: 'Nearest MySpa',
+    marketFit: 'Market Potential',
+    marketFitHigh: 'HIGH',
+    marketFitMedium: 'MEDIUM',
+    marketFitLow: 'LOW',
+    roiButton: 'Start ROI Calculator',
+    withinRadius: 'within {radius} km radius',
+    km: 'km',
+    noLocationSelected: 'Select a city from the search to see details.',
+  },
+  calculator: {
+    title: 'ROI Calculator',
+    noData: 'No data available. Adjust your inputs.',
+    wizard: {
+      stepInvestment: 'Costs',
+      stepRevenue: 'Revenue',
+      stepResults: 'Results',
+      back: 'Back',
+      backToHome: 'Back to Home',
+      next: 'Next',
+    },
+    steps: {
+      investment: 'Costs',
+      revenue: 'Revenue',
+      results: 'Results',
+    },
+    investments: {
+      rentMonthly: 'Monthly Rent',
+      rentMonthlyTooltip:
+        'Monthly rent for your business premises. In good locations in German cities typically €2,000–6,000.',
+      renovation: 'Renovation & Conversion',
+      renovationTooltip: 'One-time costs for converting premises to MySpa standards.',
+      equipment: 'Equipment & Furnishing',
+      equipmentTooltip:
+        'Sauna, hot tub, lighting, sound system, and furniture for private spa rooms.',
+      marketingLaunch: 'Marketing Launch Budget',
+      marketingLaunchTooltip:
+        'Costs for the opening campaign: social media, local advertising, events.',
+      staffCount: 'Staff Count (initial)',
+      staffCountTooltip: 'Number of employees for initial operations. Usually 2–4 people.',
+      staffCostMonthly: 'Avg. Staff Cost/Month',
+      staffCostMonthlyTooltip: 'Average cost per employee including social contributions.',
+      insuranceMiscMonthly: 'Insurance & Misc/Month',
+      insuranceMiscMonthlyTooltip:
+        'Liability insurance, contents insurance, and other monthly fixed costs.',
+      franchiseFee: 'Franchise Fee (one-time)',
+      franchiseFeeTooltip:
+        'One-time fee for access to the MySpa franchise system, brand rights, and training.',
+    },
+    revenue: {
+      visitorsPerMonth: 'Expected Visitors/Month',
+      visitorsPerMonthTooltip: 'Expected number of customers per month at full capacity.',
+      averageTicket: 'Average Ticket Price',
+      averageTicketTooltip: 'Average revenue per visit (booking + add-on services).',
+      occupancyRateYear1: 'Occupancy Rate Year 1 (%)',
+      occupancyRateYear1Tooltip:
+        'Expected room occupancy in the first year. New locations often start at 30–50%.',
+      occupancyRateYear2: 'Occupancy Rate Year 2 (%)',
+      occupancyRateYear2Tooltip: 'Occupancy typically rises to 50–70% in the second year.',
+      occupancyRateYear3: 'Occupancy Rate Year 3 (%)',
+      occupancyRateYear3Tooltip: 'Established locations reach 65–85% after establishment.',
+      monthlyGrowthRate: 'Monthly Growth Rate (%)',
+      monthlyGrowthRateTooltip:
+        'Expected monthly growth in customer numbers through marketing and word of mouth.',
+      fbUpliftPercent: 'Additional F&B & Products (%)',
+      fbUpliftPercentTooltip:
+        'Additional revenue from beverages, snacks, and wellness products as uplift on ticket price.',
+    },
+    metrics: {
+      totalInvestment: 'Total Investment',
+      monthlyFixedCosts: 'Monthly Fixed Costs',
+      monthlyRevenueYear1Avg: 'Avg. Monthly Revenue Y1',
+      monthlyProfitYear1Avg: 'Avg. Monthly Profit Y1',
+      breakEvenMonth: 'Break-Even',
+      paybackPeriod: 'Payback Period',
+      paybackPeriodMonths: 'Payback Period',
+      threeYearNetProfit: '3-Year Net Profit',
+      threeYearRoi: '3-Year ROI',
+      threeYearROI: '3-Year ROI',
+      annualROI: 'Annual ROI',
+    },
+    charts: {
+      breakEvenTitle: 'Break-Even Analysis',
+      revenueTitle: 'Revenue vs. Costs',
+      cumulativeProfit: 'Cumulative Profit',
+      breakEven: 'Break-Even Line',
+      breakEvenMonth: 'Break-Even: Month {month}',
+      revenue: 'Revenue',
+      costs: 'Costs',
+      months: 'Months',
+      euros: 'Euros (€)',
+    },
+    disclaimer:
+      'Disclaimer: This is an estimate based on your assumptions. Actual results may vary. This calculation does not constitute financial advice.',
+    cta: {
+      apply: 'Become a Franchise Partner Now',
+      share: 'Share',
+      copied: 'Copied!',
+    },
+  },
+  shared: {
+    back: 'Back',
+    next: 'Next',
+    showResults: 'Show Results',
+    loading: 'Loading...',
+  },
+};
