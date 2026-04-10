@@ -17,6 +17,7 @@ export default defineConfig(({ mode }) => ({
         manualChunks: {
           map: ['leaflet'],
           charts: ['chart.js', 'vue-chartjs'],
+          pdf: ['jspdf', 'jspdf-autotable'],
         },
       },
     },

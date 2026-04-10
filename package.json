@@ -18,6 +18,8 @@
   },
   "dependencies": {
     "chart.js": "^4.4.0",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.7",
     "leaflet": "^1.9.4",
     "pinia": "^2.1.7",
     "vue": "^3.3.11",
