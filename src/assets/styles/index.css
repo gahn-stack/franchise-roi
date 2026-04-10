@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-myspa-navy: #1c2b6e;
+  --color-myspa-blue: #2563eb;
+  --color-myspa-green: #10b981;
+  --color-myspa-amber: #f59e0b;
+  --color-myspa-red: #ef4444;
+  --color-myspa-bg: #f8fafc;
+  --color-myspa-surface: #ffffff;
+}
+
+/* Range slider thumb styling */
+input[type="range"].slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #1c2b6e;
+  border: 3px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  margin-top: -6px;
+}
+
+input[type="range"].slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #1c2b6e;
+  border: 3px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+input[type="range"].slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 9999px;
+}
+
+input[type="range"].slider::-moz-range-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: transparent;
+}
