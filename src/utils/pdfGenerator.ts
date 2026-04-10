@@ -211,16 +211,7 @@ export async function generatePdfReport(options: PdfGeneratorOptions): Promise<v
 
   // Section title
   const sectionTitle = isGermanLocale ? 'Diagramme' : 'Charts';
-  if (currentY + 6 > pageBottomY) {
-    doc.addPage();
-    currentY = 20;
-  } else {
-    currentY += 8;
-  }
-  doc.setFontSize(13);
-  doc.setTextColor(28, 43, 110);
-  doc.text(sectionTitle, 15, currentY);
-  currentY += 8;
+  let sectionTitlePrinted = false;
 
   const chartTitles = isGermanLocale
     ? ['Break-Even-Analyse', 'Umsatz vs Kosten']
@@ -232,16 +223,17 @@ export async function generatePdfReport(options: PdfGeneratorOptions): Promise<v
     const printWidth = 180;
     const aspectRatio = canvas.width / canvas.height;
     const imgHeight = printWidth / aspectRatio;
-    // If not enough space, add a new page
     let y = posY;
     if (y + imgHeight + 14 > pageBottomY) {
       doc.addPage();
       y = 20;
-      // New page: redraw section title on new page
+    }
+    if (!sectionTitlePrinted) {
       doc.setFontSize(13);
       doc.setTextColor(28, 43, 110);
       doc.text(sectionTitle, 15, y);
       y += 8;
+      sectionTitlePrinted = true;
     }
     doc.setFontSize(12);
     doc.setTextColor(0, 0, 0);
