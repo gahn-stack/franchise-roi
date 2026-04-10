@@ -2,6 +2,7 @@
 import { computed, ref } from 'vue';
 import { useI18n } from 'vue-i18n';
 import SvgLogo from '@/components/shared/SvgLogo.vue';
+import { setLocale } from '@/i18n';
 
 const { locale, t } = useI18n();
 
@@ -16,10 +17,6 @@ const applyUrl = computed(() => {
   });
   return `${baseUrl}?${params.toString()}`;
 });
-
-function setLocale(lang: string) {
-  locale.value = lang;
-}
 
 function toggleMenu() {
   menuOpen.value = !menuOpen.value;

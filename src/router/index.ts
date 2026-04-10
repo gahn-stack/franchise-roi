@@ -13,6 +13,11 @@ const router = createRouter({
       name: 'calculator',
       component: () => import('@/views/CalculatorView.vue'),
     },
+    {
+      path: '/comparison',
+      name: 'comparison',
+      component: () => import('@/views/ComparisonView.vue'),
+    },
   ],
 });
 

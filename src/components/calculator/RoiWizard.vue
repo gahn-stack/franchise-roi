@@ -92,19 +92,37 @@
 </template>
 
 <script setup lang="ts">
-import { computed, watch } from 'vue';
+import { computed, onMounted, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { useRouter } from 'vue-router';
 import InvestmentForm from '@/components/calculator/InvestmentForm.vue';
 import ResultsDashboard from '@/components/calculator/ResultsDashboard.vue';
 import RevenueForm from '@/components/calculator/RevenueForm.vue';
 import BaseButton from '@/components/shared/BaseButton.vue';
+import { useLocationData } from '@/composables/useLocationData';
 import { calculateMonthlyProjection, calculateRoiMetrics } from '@/composables/useRoiCalculation';
+import { decodeShareUrl } from '@/composables/useShareUrl';
+import { useLocationStore } from '@/stores/location.store';
 import { useWizardStore } from '@/stores/wizard.store';
 
 const { t } = useI18n();
 const router = useRouter();
 const wizardStore = useWizardStore();
+const locationStore = useLocationStore();
+const { ensureLoaded, getDemographics } = useLocationData();
+
+onMounted(async () => {
+  const shared = decodeShareUrl();
+  if (shared.investment && shared.revenue) {
+    wizardStore.updateInvestment(shared.investment);
+    wizardStore.updateRevenue(shared.revenue);
+    if (shared.cityId) {
+      await ensureLoaded();
+      locationStore.selectCityById(shared.cityId, getDemographics());
+    }
+    wizardStore.setStep(2);
+  }
+});
 
 const currentStep = computed(() => wizardStore.currentStep);
 
