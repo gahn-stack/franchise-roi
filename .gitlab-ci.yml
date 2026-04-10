@@ -1,0 +1,6 @@
+include:
+  - project: myspa/cicd
+    file: ci-templates/vue-frontend.yaml
+
+variables:
+  CONTAINER_NAME: $CI_PROJECT_NAME
