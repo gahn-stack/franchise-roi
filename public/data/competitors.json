@@ -1,0 +1,455 @@
+{
+  "version": "2026.1",
+  "lastUpdated": "2026-04-10",
+  "source": "Manual curation from public web sources (therme-erding.de, vabali.de, meridianspa.de, myspa.me, wellnest.co, viwa-spa.de, pure-spa.de)",
+  "competitors": [
+    {
+      "name": "Therme Erding",
+      "chain": "Therme Erding",
+      "city": "Erding",
+      "lat": 48.2903,
+      "lng": 11.8867,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Caracalla Therme",
+      "chain": "Carasana Bäderbetriebe",
+      "city": "Baden-Baden",
+      "lat": 48.7637,
+      "lng": 8.2453,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Thermen & Badewelt Sinsheim",
+      "chain": "Thermarium",
+      "city": "Sinsheim",
+      "lat": 49.1415,
+      "lng": 8.8787,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Vabali Spa Berlin",
+      "chain": "Vabali Spa",
+      "city": "Berlin",
+      "lat": 52.5317,
+      "lng": 13.3548,
+      "type": "day_spa"
+    },
+    {
+      "name": "Vabali Spa Düsseldorf",
+      "chain": "Vabali Spa",
+      "city": "Düsseldorf",
+      "lat": 51.1657,
+      "lng": 6.8706,
+      "type": "day_spa"
+    },
+    {
+      "name": "Vabali Spa Hamburg",
+      "chain": "Vabali Spa",
+      "city": "Glinde",
+      "lat": 53.5333,
+      "lng": 10.2167,
+      "type": "day_spa"
+    },
+    {
+      "name": "MeridianSpa Berlin Spandau",
+      "chain": "David Lloyd Meridian",
+      "city": "Berlin",
+      "lat": 52.534,
+      "lng": 13.1948,
+      "type": "fitness_spa"
+    },
+    {
+      "name": "MeridianSpa Frankfurt Skyline Plaza",
+      "chain": "David Lloyd Meridian",
+      "city": "Frankfurt am Main",
+      "lat": 50.1089,
+      "lng": 8.6587,
+      "type": "fitness_spa"
+    },
+    {
+      "name": "MeridianSpa Hamburg Alstertal",
+      "chain": "David Lloyd Meridian",
+      "city": "Hamburg",
+      "lat": 53.6569,
+      "lng": 10.1137,
+      "type": "fitness_spa"
+    },
+    {
+      "name": "MeridianSpa Hamburg Am Michel",
+      "chain": "David Lloyd Meridian",
+      "city": "Hamburg",
+      "lat": 53.5459,
+      "lng": 9.9795,
+      "type": "fitness_spa"
+    },
+    {
+      "name": "MeridianSpa Hamburg Barmbek",
+      "chain": "David Lloyd Meridian",
+      "city": "Hamburg",
+      "lat": 53.5958,
+      "lng": 10.0281,
+      "type": "fitness_spa"
+    },
+    {
+      "name": "MeridianSpa Hamburg Eppendorf",
+      "chain": "David Lloyd Meridian",
+      "city": "Hamburg",
+      "lat": 53.5903,
+      "lng": 9.9772,
+      "type": "fitness_spa"
+    },
+    {
+      "name": "MeridianSpa Hamburg Wandsbek",
+      "chain": "David Lloyd Meridian",
+      "city": "Hamburg",
+      "lat": 53.5833,
+      "lng": 10.1083,
+      "type": "fitness_spa"
+    },
+    {
+      "name": "Therme Euskirchen",
+      "chain": "Thermen & Badewelt Euskirchen",
+      "city": "Euskirchen",
+      "lat": 50.8206,
+      "lng": 6.8653,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Tropical Islands",
+      "chain": "Parques Reunidos",
+      "city": "Krausnick-Groß Wasserburg",
+      "lat": 52.0375,
+      "lng": 13.7486,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Kristall Palm Beach",
+      "chain": "Kristall Therme",
+      "city": "Stein",
+      "lat": 49.4061,
+      "lng": 11.0063,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Claudius Therme",
+      "chain": "Claudius Therme",
+      "city": "Köln",
+      "lat": 50.9472,
+      "lng": 7.0056,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Taunus Therme",
+      "chain": "Taunus Therme",
+      "city": "Bad Homburg",
+      "lat": 50.2278,
+      "lng": 8.6114,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Therme Bad Wörishofen",
+      "chain": "Therme Bad Wörishofen",
+      "city": "Bad Wörishofen",
+      "lat": 47.95,
+      "lng": 10.55,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Mineraltherme Böblingen",
+      "chain": "Mineraltherme Böblingen",
+      "city": "Böblingen",
+      "lat": 48.6878,
+      "lng": 8.9892,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Europa Therme Bad Füssing",
+      "chain": "Europa Therme",
+      "city": "Bad Füssing",
+      "lat": 48.4464,
+      "lng": 12.9233,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "KissSalis Therme",
+      "chain": "KissSalis",
+      "city": "Bad Kissingen",
+      "lat": 50.2033,
+      "lng": 10.0761,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Toskana Therme Bad Sulza",
+      "chain": "Toskana Therme",
+      "city": "Bad Sulza",
+      "lat": 51.05,
+      "lng": 11.5667,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Saarow Therme",
+      "chain": "Saarow Therme",
+      "city": "Bad Saarow",
+      "lat": 52.3333,
+      "lng": 14.0833,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Liquidrom",
+      "chain": "Liquidrom",
+      "city": "Berlin",
+      "lat": 52.5089,
+      "lng": 13.3747,
+      "type": "day_spa"
+    },
+    {
+      "name": "Mediterana",
+      "chain": "Mediterana",
+      "city": "Bergisch Gladbach",
+      "lat": 50.9906,
+      "lng": 7.1281,
+      "type": "day_spa"
+    },
+    {
+      "name": "Bali Therme",
+      "chain": "Bali Therme",
+      "city": "Bad Oeynhausen",
+      "lat": 52.2056,
+      "lng": 8.7833,
+      "type": "day_spa"
+    },
+    {
+      "name": "Therme Bad Steben",
+      "chain": "Therme Bad Steben",
+      "city": "Bad Steben",
+      "lat": 50.3,
+      "lng": 11.65,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Kristall Saunatherme Ludwigsfelde",
+      "chain": "Kristall Therme",
+      "city": "Ludwigsfelde",
+      "lat": 52.2667,
+      "lng": 13.1667,
+      "type": "sauna"
+    },
+    {
+      "name": "Carolus Thermen Aachen",
+      "chain": "Carolus Thermen",
+      "city": "Aachen",
+      "lat": 50.7678,
+      "lng": 6.0914,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Wellnest Cologne",
+      "chain": "Wellnest",
+      "city": "Köln",
+      "lat": 50.9375,
+      "lng": 6.9603,
+      "type": "premium_spa"
+    },
+    {
+      "name": "Wellnest Essen",
+      "chain": "Wellnest",
+      "city": "Essen",
+      "lat": 51.4556,
+      "lng": 7.0116,
+      "type": "premium_spa"
+    },
+    {
+      "name": "Wellnest Bonn",
+      "chain": "Wellnest",
+      "city": "Bonn",
+      "lat": 50.7374,
+      "lng": 7.0982,
+      "type": "premium_spa"
+    },
+    {
+      "name": "VIWA Private Spa",
+      "chain": "VIWA Spa",
+      "city": "Wuppertal",
+      "lat": 51.2562,
+      "lng": 7.1398,
+      "type": "premium_spa"
+    },
+    {
+      "name": "Pure Spa Oberhausen",
+      "chain": "Pure Spa",
+      "city": "Oberhausen",
+      "lat": 51.4967,
+      "lng": 6.8636,
+      "type": "premium_spa"
+    },
+    {
+      "name": "Friedrichsbad",
+      "chain": "Carasana Bäderbetriebe",
+      "city": "Baden-Baden",
+      "lat": 48.7628,
+      "lng": 8.2472,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Kaiser-Friedrich-Therme",
+      "chain": "Kaiser-Friedrich-Therme",
+      "city": "Wiesbaden",
+      "lat": 50.08,
+      "lng": 8.24,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Münster-Therme",
+      "chain": "Münster-Therme",
+      "city": "Münster",
+      "lat": 51.9624,
+      "lng": 7.6257,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Bodensee Therme",
+      "chain": "Bodensee Therme",
+      "city": "Konstanz",
+      "lat": 47.6592,
+      "lng": 9.175,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Westfalen Therme",
+      "chain": "Westfalen Therme",
+      "city": "Bad Lippspringe",
+      "lat": 51.7833,
+      "lng": 8.8333,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Vita Classica Therme",
+      "chain": "Vita Classica",
+      "city": "Bad Krozingen",
+      "lat": 47.85,
+      "lng": 7.6333,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Ith Sole Therme",
+      "chain": "Ith Sole Therme",
+      "city": "Salzhemmendorf",
+      "lat": 52.0667,
+      "lng": 9.6167,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Monte Mare Seesauna",
+      "chain": "Monte Mare",
+      "city": "Tegernsee",
+      "lat": 47.7,
+      "lng": 11.75,
+      "type": "sauna"
+    },
+    {
+      "name": "Badeparadies Schwarzwald",
+      "chain": "Badeparadies Schwarzwald",
+      "city": "Titisee-Neustadt",
+      "lat": 47.9167,
+      "lng": 8.2167,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "AlbThermen Bad Urach",
+      "chain": "AlbThermen",
+      "city": "Bad Urach",
+      "lat": 48.4944,
+      "lng": 9.3981,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Toskana Therme Bad Schandau",
+      "chain": "Toskana Therme",
+      "city": "Bad Schandau",
+      "lat": 50.9167,
+      "lng": 14.25,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Kaifu-Sole",
+      "chain": "Kaifu-Sole",
+      "city": "Hamburg",
+      "lat": 53.5511,
+      "lng": 9.9937,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Obermain Therme Bad Staffelstein",
+      "chain": "Obermain Therme",
+      "city": "Bad Staffelstein",
+      "lat": 50.0056,
+      "lng": 11.0056,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Keidel Therme",
+      "chain": "Keidel Therme",
+      "city": "Freiburg im Breisgau",
+      "lat": 48,
+      "lng": 7.85,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Carolus Thermen",
+      "chain": "Carolus Thermen",
+      "city": "Aachen",
+      "lat": 50.7678,
+      "lng": 6.0914,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Saunapark Siebengebirge",
+      "chain": "Saunapark Siebengebirge",
+      "city": "Königswinter",
+      "lat": 50.6833,
+      "lng": 7.2167,
+      "type": "sauna"
+    },
+    {
+      "name": "Mona Mare",
+      "chain": "Mona Mare",
+      "city": "Monheim am Rhein",
+      "lat": 51.0833,
+      "lng": 6.8833,
+      "type": "sauna"
+    },
+    {
+      "name": "Rotherma",
+      "chain": "Rotherma",
+      "city": "Gaggenau",
+      "lat": 48.8,
+      "lng": 8.3,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Roetgen Therme",
+      "chain": "Roetgen Therme",
+      "city": "Roetgen",
+      "lat": 50.6167,
+      "lng": 6.2,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Bad Bevensen Spa",
+      "chain": "Bad Bevensen",
+      "city": "Bad Bevensen",
+      "lat": 53.0833,
+      "lng": 10.3167,
+      "type": "thermal_bath"
+    },
+    {
+      "name": "Sieben Welten Therme & Spa Resort",
+      "chain": "Sieben Welten",
+      "city": "Künzell",
+      "lat": 50.55,
+      "lng": 9.67,
+      "type": "thermal_bath"
+    }
+  ]
+}

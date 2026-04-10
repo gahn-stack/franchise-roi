@@ -1,0 +1,55 @@
+{
+  "version": "2026.1",
+  "lastUpdated": "2026-04-10",
+  "source": "myspa.me",
+  "locations": [
+    {
+      "id": "stuttgart",
+      "name": "MySpa Stuttgart",
+      "city": "Stuttgart",
+      "lat": 48.7758,
+      "lng": 9.1829,
+      "plz": "70173"
+    },
+    {
+      "id": "mainz",
+      "name": "MySpa Mainz",
+      "city": "Mainz",
+      "lat": 50.0012,
+      "lng": 8.2761,
+      "plz": "55116"
+    },
+    {
+      "id": "hannover",
+      "name": "MySpa Hannover",
+      "city": "Hannover",
+      "lat": 52.3744,
+      "lng": 9.7386,
+      "plz": "30159"
+    },
+    {
+      "id": "munich",
+      "name": "MySpa München",
+      "city": "München",
+      "lat": 48.1484,
+      "lng": 11.568,
+      "plz": "80331"
+    },
+    {
+      "id": "mannheim",
+      "name": "MySpa Mannheim",
+      "city": "Mannheim",
+      "lat": 49.4875,
+      "lng": 8.466,
+      "plz": "68159"
+    },
+    {
+      "id": "esslingen",
+      "name": "MySpa Esslingen",
+      "city": "Esslingen am Neckar",
+      "lat": 48.7364,
+      "lng": 9.3036,
+      "plz": "73728"
+    }
+  ]
+}
