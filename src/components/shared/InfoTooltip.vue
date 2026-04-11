@@ -1,5 +1,13 @@
 <template>
-  <span class="relative inline-flex" @mouseenter="open" @mouseleave="show = false" @focusin="open" @focusout="show = false">
+  <span
+    class="relative inline-flex"
+    @mouseenter="open"
+    @mouseleave="scheduleClose"
+    @focusin="open"
+    @focusout="scheduleClose"
+    @touchstart.prevent="toggle"
+    @click.stop
+  >
     <button
       ref="triggerRef"
       type="button"
@@ -9,21 +17,26 @@
     >
       ?
     </button>
-    <span
-      v-if="show"
-      :id="tooltipId"
-      ref="tooltipRef"
-      role="tooltip"
-      class="fixed z-[9999] whitespace-normal rounded-lg bg-gray-900 px-3 py-2 text-xs text-white shadow-lg"
-      :style="tooltipStyle"
-    >
-      {{ text }}
-    </span>
+    <Teleport to="body">
+      <span
+        v-if="show"
+        :id="tooltipId"
+        ref="tooltipRef"
+        role="tooltip"
+        class="fixed z-[9999] whitespace-normal rounded-lg bg-gray-900 px-3 py-2 text-xs text-white shadow-lg"
+        :style="tooltipStyle"
+        @mouseenter="cancelClose"
+        @mouseleave="scheduleClose"
+        @touchstart.stop
+      >
+        {{ text }}
+      </span>
+    </Teleport>
   </span>
 </template>
 
 <script setup lang="ts">
-import { nextTick, ref } from 'vue';
+import { nextTick, onBeforeUnmount, ref } from 'vue';
 
 defineProps<{
   text: string;
@@ -38,10 +51,30 @@ const tooltipId = `tooltip-${++tooltipCounter}`;
 
 const tooltipStyle = ref<Record<string, string>>({});
 
-async function open() {
-  show.value = true;
-  await nextTick();
+let closeTimer: ReturnType<typeof setTimeout> | null = null;
 
+function scheduleClose() {
+  closeTimer = setTimeout(() => {
+    show.value = false;
+  }, 150);
+}
+
+function cancelClose() {
+  if (closeTimer) {
+    clearTimeout(closeTimer);
+    closeTimer = null;
+  }
+}
+
+function toggle() {
+  if (show.value) {
+    show.value = false;
+  } else {
+    open();
+  }
+}
+
+function position() {
   if (!triggerRef.value || !tooltipRef.value) return;
 
   const triggerRect = triggerRef.value.getBoundingClientRect();
@@ -50,7 +83,7 @@ async function open() {
   const tooltipWidth = tooltipEl.offsetWidth;
   const tooltipHeight = tooltipEl.offsetHeight;
   const gap = 8;
-  const padding = 8;
+  const padding = 12;
 
   let top = triggerRect.bottom + gap;
   let left = triggerRect.left + triggerRect.width / 2 - tooltipWidth / 2;
@@ -66,12 +99,36 @@ async function open() {
     top = triggerRect.top - tooltipHeight - gap;
   }
 
+  if (top < padding) {
+    top = padding;
+  }
+
   tooltipStyle.value = {
     position: 'fixed',
     top: `${top}px`,
     left: `${left}px`,
     minWidth: '200px',
-    maxWidth: '280px',
+    maxWidth: `calc(100vw - ${padding * 2}px)`,
   };
 }
+
+async function open() {
+  cancelClose();
+  show.value = true;
+  await nextTick();
+  position();
+}
+
+function onScrollOrResize() {
+  if (show.value) position();
+}
+
+window.addEventListener('scroll', onScrollOrResize, true);
+window.addEventListener('resize', onScrollOrResize);
+
+onBeforeUnmount(() => {
+  window.removeEventListener('scroll', onScrollOrResize, true);
+  window.removeEventListener('resize', onScrollOrResize);
+  if (closeTimer) clearTimeout(closeTimer);
+});
 </script>
