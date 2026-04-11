@@ -108,7 +108,7 @@ function position() {
     top: `${top}px`,
     left: `${left}px`,
     minWidth: '200px',
-    maxWidth: `calc(100vw - ${padding * 2}px)`,
+    maxWidth: '280px',
   };
 }
 
@@ -119,16 +119,40 @@ async function open() {
   position();
 }
 
-function onScrollOrResize() {
-  if (show.value) position();
+function dismiss() {
+  show.value = false;
 }
 
-window.addEventListener('scroll', onScrollOrResize, true);
-window.addEventListener('resize', onScrollOrResize);
+function onScroll() {
+  if (show.value) dismiss();
+}
+
+function onOutsideTouch(e: TouchEvent) {
+  if (!tooltipRef.value || !triggerRef.value) return;
+  const target = e.target as Node;
+  if (!tooltipRef.value.contains(target) && !triggerRef.value.contains(target)) {
+    dismiss();
+  }
+}
+
+function onDocumentClick(e: MouseEvent) {
+  if (!tooltipRef.value || !triggerRef.value) return;
+  const target = e.target as Node;
+  if (!tooltipRef.value.contains(target) && !triggerRef.value.contains(target)) {
+    dismiss();
+  }
+}
+
+window.addEventListener('scroll', onScroll, true);
+window.addEventListener('resize', onScroll);
+document.addEventListener('touchstart', onOutsideTouch, { passive: true });
+document.addEventListener('click', onDocumentClick, true);
 
 onBeforeUnmount(() => {
-  window.removeEventListener('scroll', onScrollOrResize, true);
-  window.removeEventListener('resize', onScrollOrResize);
+  window.removeEventListener('scroll', onScroll, true);
+  window.removeEventListener('resize', onScroll);
+  document.removeEventListener('touchstart', onOutsideTouch);
+  document.removeEventListener('click', onDocumentClick, true);
   if (closeTimer) clearTimeout(closeTimer);
 });
 </script>
