@@ -114,6 +114,13 @@ function position() {
 
 async function open() {
   cancelClose();
+  tooltipStyle.value = {
+    position: 'fixed',
+    top: '-9999px',
+    left: '0px',
+    minWidth: '200px',
+    maxWidth: '280px',
+  };
   show.value = true;
   await nextTick();
   position();
