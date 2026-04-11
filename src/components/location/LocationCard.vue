@@ -105,15 +105,15 @@ function startRoiCalculator() {
     </div>
 
     <div class="space-y-3 border-t border-gray-100 pt-4">
-      <div class="flex items-center justify-between">
+      <div class="flex items-center justify-between gap-2">
         <span class="text-sm text-gray-600">{{ t('location.competitorsNearby') }}</span>
-        <span class="text-sm font-semibold text-gray-900">
+        <span class="shrink-0 text-right text-sm font-semibold text-gray-900">
           {{ competitorsNearby }} ({{ t('location.withinRadius', { radius: COMPETITOR_RADIUS_KM }) }})
         </span>
       </div>
-      <div class="flex items-center justify-between">
+      <div class="flex items-center justify-between gap-2">
         <span class="text-sm text-gray-600">{{ t('location.nearestMySpa') }}</span>
-        <span class="text-sm font-semibold text-gray-900">
+        <span class="shrink-0 text-right text-sm font-semibold text-gray-900">
           {{ nearestMySpa ? formatDistance(nearestMySpa.distanceKm) : '—' }}
         </span>
       </div>
