@@ -112,6 +112,7 @@ const locationStore = useLocationStore();
 const { ensureLoaded, getDemographics } = useLocationData();
 
 onMounted(async () => {
+  window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
   const shared = decodeShareUrl();
   if (shared.investment && shared.revenue) {
     wizardStore.updateInvestment(shared.investment);
@@ -144,6 +145,7 @@ watch(currentStep, () => {
 
 function goBack() {
   if (wizardStore.currentStep === 0) {
+    window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
     router.push('/');
   } else if (wizardStore.currentStep > 0) {
     wizardStore.setStep(wizardStore.currentStep - 1);
