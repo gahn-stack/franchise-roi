@@ -159,7 +159,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <div class="relative h-full min-h-[400px] w-full overflow-hidden rounded-xl">
+  <div class="relative z-10 h-full min-h-[400px] w-full overflow-hidden rounded-xl">
     <div
       v-if="isMapLoading"
       class="flex h-full min-h-[400px] w-full items-center justify-center bg-myspa-surface"
